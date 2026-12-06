@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ورّيني | Warreeny — خلي أهلك يستخدموا الموبايل بثقة وأمان</title>
+  <meta name="description" content="ورّيني هو أول مساعد ذكي بيشاور على الزرار بالظبط، ويشرح بالصوت المصري خطوة بخطوة، ويحمي أهلك من روابط النصب." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Minimal Top Navbar (Landing View) -->
+  <header class="top-navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="brandHomeLink" aria-label="ورّيني الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2" />
+            <circle cx="12" cy="12" r="4" fill="currentColor" />
+            <path d="M12 2V5M12 19V22M2 12H5M19 12H22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>ورّيني</strong>
+          <small>Warreeny by Rovaa AI</small>
+        </span>
+      </a>
+
+      <nav class="main-nav-links" aria-label="التنقل الرئيسي">
+        <a href="#features" class="nav-link">المميزات</a>
+        <a href="#pricing" class="nav-link">الأسعار</a>
+        <button type="button" class="nav-link nav-link-live" id="tabPrototype">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>جرّب التطبيق لايف</span>
+        </button>
+      </nav>
+
+      <button type="button" class="nav-download-btn" id="navDownloadBtn">
+        حمّل التطبيق
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         VIEW 1: B2C CONSUMER & FAMILY LANDING PAGE
+         ========================================================= -->
+    <section id="viewLanding" class="app-view is-active" aria-labelledby="heroHeadline">
+      <!-- Hero Section -->
+      <div class="container hero-section">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>مساعدك العائلي بالعامية المصرية — أمان وسهولة لأهلك</span>
+          </div>
+
+          <h1 id="heroHeadline" class="hero-title">
+            خلي أهلك يستخدموا الموبايل بثقة.. ومن غير ما يتوهوا
+          </h1>
+
+          <p class="hero-subtitle">
+            ورّيني هو أول مساعد ذكي بيشاور على الزرار بالظبط، ويشرح بالصوت المصري خطوة بخطوة، ويحميهم من روابط النصب.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn-primary-cta" id="heroDownloadBtn">
+              📲 حمّل التطبيق (Android)
+            </button>
+            <button type="button" class="btn-secondary-cta" id="heroStartDemoBtn">
+              ▶️ جرّب البروتوتايب لايف
+            </button>
+          </div>
+
+          <div class="hero-trust-row">
+            <span>✓ صوت مصري دافي وواضح</span>
+            <span>✓ بدون حفظ كلمات سر</span>
+            <span>✓ تجربة مجانية 7 أيام</span>
+          </div>
+        </div>
+
+        <!-- Clean Visual Phone Preview Carousel -->
+        <div class="hero-visual">
+          <div class="hero-carousel-wrap" id="heroCarousel">
+            <div class="hero-carousel-top">
+              <span class="mock-chip">تقدر تقلّب بين شاشات الديمو</span>
+              <span class="mock-status" id="heroSlideTitle">دفع فاتورة الكهرباء</span>
+            </div>
+
+            <div class="carousel-stage">
+              <button
+                type="button"
+                class="carousel-arrow"
+                id="heroPrevSlide"
+                aria-label="الشاشة السابقة"
+                title="السابق"
+              >
+                →
+              </button>
+
+              <div class="hero-phone-mockup">
+                <div class="hero-phone-notch" aria-hidden="true">
+                  <span></span>
+                </div>
+                <div class="hero-phone-status" dir="ltr">
+                  <span>1:05</span>
+                  <span>5G • 94%</span>
+                </div>
+
+                <div class="hero-phone-viewport" id="heroPhoneViewport">
+                  <!-- Slide 1: Electricity Bill -->
+                  <article class="hero-slide is-active" data-slide-index="0" data-slide-title="دفع فاتورة الكهرباء">
+                    <div class="slide-app-header slide-bank-hdr">
+                      <strong>🏦 بنك النيل</strong>
+                      <span>14,850 ج.م</span>
+                    </div>
+                    <div class="slide-dimmed-item">تحويل بنكي دولي</div>
+                    <div class="slide-highlight-box">
+                      <span>⚡ دفع فاتورة الكهرباء</span>
+                      <span class="slide-pointer-hand" aria-hidden="true">👆</span>
+                    </div>
+                    <div class="slide-dimmed-item">كشف الحساب الشهري</div>
+                    <div class="slide-speech-bubble">
+                      <div class="mock-wave" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span>
+                      </div>
+                      <p>"بص يا سيدي، دوس على الزرار اللي منوّر ده"</p>
+                    </div>
+                  </article>
+
+                  <!-- Slide 2: Google Account -->
+                  <article class="hero-slide" data-slide-index="1" data-slide-title="إنشاء حساب جوجل">
+                    <div class="slide-app-header slide-google-hdr">
+                      <strong dir="ltr">
+                        <span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span>
+                      </strong>
+                      <span class="slide-step-pill">خطوة 2 من 3</span>
+                    </div>
+                    <div class="slide-google-body">
+                      <span class="slide-field-lbl">عنوان البريد الإلكتروني</span>
+                      <div class="slide-highlight-input" dir="ltr">
+                        soaad.ibrahim@gmail.com
+                      </div>
+                    </div>
+                    <div class="slide-speech-bubble slide-speech-lg">
+                      <div class="mock-wave" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span>
+                      </div>
+                      <p>"خطوة بسيطة: اكتب الإيميل بتاعك هنا أو اختار المقترح، وبعدها دوس التالي."</p>
+                    </div>
+                  </article>
+
+                  <!-- Slide 3: Scam Shield + Family Alert -->
+                  <article class="hero-slide" data-slide-index="2" data-slide-title="درع الحماية من النصب 🛡️">
+                    <div class="slide-app-header slide-wa-hdr">
+                      <strong>💬 واتساب</strong>
+                      <span>رقم مجهول</span>
+                    </div>
+                    <div class="slide-scam-msg">
+                      <p>مبروك كسبت 50 ألف جنيه! اضغط لاستلام الجائزة:</p>
+                      <span class="slide-blocked-link" dir="ltr">🚫 nile-prize-50k.xyz</span>
+                    </div>
+                    <div class="slide-red-warning">
+                      <strong>⚠️ حاسب! رابط نصب واحتيال</strong>
+                      <p>ورّيني منع فتح الرابط لحماية حسابك البنكي.</p>
+                    </div>
+                    <div class="slide-family-alert">
+                      <span>🔔 تنبيه عائلي: تم إرسال إشعار فوري لابنك (أحمد)</span>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="hero-phone-bar" aria-hidden="true"></div>
+              </div>
+
+              <button
+                type="button"
+                class="carousel-arrow"
+                id="heroNextSlide"
+                aria-label="الشاشة التالية"
+                title="التالي"
+              >
+                ←
+              </button>
+            </div>
+
+            <div class="carousel-dots" role="tablist" aria-label="اختيار شاشة العرض">
+              <button type="button" class="carousel-dot is-active" data-slide-dot="0" aria-label="دفع فاتورة الكهرباء"></button>
+              <button type="button" class="carousel-dot" data-slide-dot="1" aria-label="إنشاء حساب جوجل"></button>
+              <button type="button" class="carousel-dot" data-slide-dot="2" aria-label="درع الحماية من النصب"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Simple Feature Cards ("ليه ورّيني؟") -->
+      <section id="features" class="container section-block" aria-labelledby="whyWarreenyTitle">
+        <div class="section-header">
+          <span class="section-tag">ليه ورّيني؟</span>
+          <h2 id="whyWarreenyTitle" class="section-title">مصمم خصيصاً عشان يريّحك ويطمنك على أهلك</h2>
+          <p class="section-desc">3 مميزات بتخلي أي حد يستخدم الموبايل لوحده بكل ثقة وأمان.</p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="feature-card">
+            <div class="feature-icon-box icon-teal" aria-hidden="true">🎙️</div>
+            <h3>يتكلم معاهم بالمصري</h3>
+            <p>شرح بسيط ودافي بدون مصطلحات تقنية، كأنك قاعد جنبهم وبتشرحلهم بنفسك.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-box icon-amber" aria-hidden="true">👆</div>
+            <h3>ينوّر الزرار المطلوب</h3>
+            <p>إشارة واضحة على الزرار اللي يدوسوا عليه خطوة بخطوة من غير أي تشتيت.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-box icon-red" aria-hidden="true">🛡️</div>
+            <h3>درع حماية من النصب</h3>
+            <p>يكشف الروابط الوهمية ورسائل الاحتيال على واتساب وينبّه الأبناء فوراً.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Pricing Section ("باقات الاشتراك") -->
+      <section id="pricing" class="container section-block" aria-labelledby="pricingTitle">
+        <div class="section-header">
+          <span class="section-tag">باقات الاشتراك</span>
+          <h2 id="pricingTitle" class="section-title">اختار الباقة المناسبة ليك ولعيلتك</h2>
+          <p class="section-desc">ابدأ فوراً مع <strong>تجربة مجانية 7 أيام</strong> — وتقدر تلغي في أي وقت.</p>
+
+          <!-- Interactive Monthly / Yearly Toggle -->
+          <div class="billing-toggle-wrap">
+            <div class="billing-toggle" id="billingToggle" role="group" aria-label="دورة الفوترة">
+              <button type="button" class="billing-btn is-active" data-billing="monthly">
+                شهري
+              </button>
+              <button type="button" class="billing-btn" data-billing="yearly">
+                <span>سنوي - وفّر 20%</span>
+              </button>
+            </div>
+            <span class="trial-note-pill">✨ تجربة مجانية 7 أيام</span>
+          </div>
+        </div>
+
+        <div class="pricing-grid-2">
+          <!-- Card 1: Individual Plan -->
+          <article class="pricing-card">
+            <div class="plan-header">
+              <h3>باقة الفرد</h3>
+              <p class="plan-subtitle">لفرد واحد (جهاز واحد)</p>
+            </div>
+
+            <div class="plan-price">
+              <strong id="individualPriceAmount">50 ج.م</strong>
+              <span id="individualPricePeriod">/ شهرياً</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>مساعدات صوتية غير محدودة بالعامية المصرية</li>
+              <li>توجيه خطوة بخطوة بالـ Highlight</li>
+              <li>درع الحماية الكامل من روابط النصب والرسائل الوهمية</li>
+              <li>اختيار الصوت المصري المفضل</li>
+            </ul>
+
+            <button
+              type="button"
+              class="plan-btn plan-btn-outline"
+              data-subscribe-plan="individual"
+            >
+              اشترك في باقة الفرد
+            </button>
+          </article>
+
+          <!-- Card 2: Family Plan (Highlighted) -->
+          <article class="pricing-card pricing-card-featured">
+            <span class="plan-badge-amber">⭐ الأكثر توفيراً</span>
+
+            <div class="plan-header">
+              <h3>باقة العيلة</h3>
+              <p class="plan-subtitle">تسع حتى 4 أفراد (وفّر 25% لكل فرد)</p>
+            </div>
+
+            <div class="plan-price">
+              <strong id="familyPriceAmount">150 ج.م</strong>
+              <span id="familyPricePeriod">/ شهرياً</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>تغطي حتى 4 أجهزة في العيلة</li>
+              <li>كل مميزات باقة الفرد بلا حدود</li>
+              <li>تنبيه الأبناء الفوري (Family Alert) عند كشف أي رابط نصب أو طلب مساعدة طارئة</li>
+              <li>أولوية الدعم والتحديثات</li>
+            </ul>
+
+            <button
+              type="button"
+              class="plan-btn plan-btn-primary"
+              data-subscribe-plan="family"
+            >
+              اشترك في باقة العيلة
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div class="footer-copy">
+            <strong>ورّيني by Rovaa AI</strong> — © 2026 Rovaa AI — جميع الحقوق محفوظة.
+          </div>
+          <div class="footer-links">
+            <a href="#features">المميزات</a>
+            <a href="#pricing">الأسعار</a>
+            <button type="button" class="footer-cta-link" id="footerDemoBtn">
+              جرّب التطبيق لايف ▶️
+            </button>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <!-- =========================================================
+         VIEW 2: PHONE-ONLY LIVE INTERACTIVE PROTOTYPE (INTACT)
+         ========================================================= -->
+    <section id="viewPrototype" class="app-view" aria-label="البروتوتايب التفاعلي المباشر">
+      <div class="container proto-phone-only">
+        <!-- Tiny Subtle Top Bar -->
+        <div class="proto-mini-topbar" role="navigation" aria-label="تبديل التطبيقات">
+          <div class="mini-apps-pills" role="group" aria-label="اختيار التطبيق">
+            <button type="button" class="miniapp-chip is-active" data-app="bank">
+              <span>🏦 بنك النيل</span>
+            </button>
+            <button type="button" class="miniapp-chip" data-app="google">
+              <span>✉️ حساب جوجل</span>
+            </button>
+            <button type="button" class="miniapp-chip" data-app="scam">
+              <span>💬 واتساب</span>
+            </button>
+          </div>
+          <button type="button" class="back-to-site-btn" id="backToLandingBtn">
+            العودة للموقع ✕
+          </button>
+        </div>
+
+        <!-- Centered Realistic Smartphone Frame -->
+        <div class="phone-stage">
+          <div class="phone-bezel">
+            <div class="phone-notch" aria-hidden="true">
+              <span class="notch-speaker"></span>
+              <span class="notch-camera"></span>
+            </div>
+
+            <!-- Phone Status Bar -->
+            <div class="phone-statusbar" dir="ltr">
+              <span class="status-time">1:05</span>
+              <div class="status-icons">
+                <span>5G</span>
+                <span>WiFi</span>
+                <span>94%</span>
+              </div>
+            </div>
+
+            <!-- Interactive Phone Screen Viewport -->
+            <div class="phone-screen" id="phoneScreen">
+              <!-- Mini-App 1: Nile Digital Bank -->
+              <div class="mini-app is-active" id="app-bank" data-app-id="bank">
+                <!-- Screen: Bank Home -->
+                <div class="app-screen is-active" id="screen-bank-home" data-screen-id="bank-home">
+                  <div class="bank-topbar">
+                    <div>
+                      <span class="bank-greeting">أهلاً بك،</span>
+                      <strong>الحاج محمود عبد الله</strong>
+                    </div>
+                    <span class="bank-logo-pill">بنك النيل</span>
+                  </div>
+
+                  <div class="bank-balance-card">
+                    <span class="balance-label">الرصيد المتاح حالياً</span>
+                    <strong class="balance-value">14,850.00 ج.م</strong>
+                    <span class="balance-acct" dir="ltr">•••• 4821</span>
+                  </div>
+
+                  <div class="bank-section-title">الخدمات السريعة</div>
+                  <div class="bank-actions-grid">
+                    <button
+                      type="button"
+                      class="bank-action-tile"
+                      data-ui-id="btn-transfer"
+                      data-ui-label="تحويل أموال"
+                    >
+                      <span class="tile-emoji">💸</span>
+                      <span>تحويل فلوس</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      class="bank-action-tile tile-featured"
+                      data-ui-id="btn-pay-electricity"
+                      data-ui-label="دفع فاتورة الكهرباء"
+                    >
+                      <span class="tile-emoji">⚡</span>
+                      <span>دفع فاتورة الكهرباء</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      class="bank-action-tile"
+                      data-ui-id="btn-water-bill"
+                      data-ui-label="فاتورة المياه"
+                    >
+                      <span class="tile-emoji">💧</span>
+                      <span>فاتورة المياه</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      class="bank-action-tile"
+                      data-ui-id="btn-cards"
+                      data-ui-label="إدارة البطاقات"
+                    >
+                      <span class="tile-emoji">💳</span>
+                      <span>الكروت والبطاقات</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Screen: Bank Electricity Bill Input -->
+                <div class="app-screen" id="screen-bank-bill" data-screen-id="bank-bill">
+                  <div class="subscreen-header">
+                    <button type="button" class="back-btn" data-nav-back="bank-home" aria-label="رجوع">→</button>
+                    <strong>دفع فاتورة الكهرباء</strong>
+                  </div>
+
+                  <div class="bill-provider-card">
+                    <span>⚡ شركة شمال القاهرة لتوزيع الكهرباء</span>
+                    <small>قيمة الفاتورة المستحقة: <strong>340 ج.م</strong></small>
+                  </div>
+
+                  <div class="form-field-block">
+                    <label for="meterNumberInput" class="field-label">رقم العداد / السداد الإلكتروني</label>
+                    <input
+                      type="text"
+                      id="meterNumberInput"
+                      class="phone-input"
+                      data-ui-id="input-meter-number"
+                      data-ui-label="إدخال رقم العداد"
+                      placeholder="اكتب رقم العداد (مثال: 40291844)"
+                      inputmode="numeric"
+                      dir="ltr"
+                    />
+                    <button
+                      type="button"
+                      class="helper-autofill-btn"
+                      id="autofillMeterBtn"
+                    >
+                      ✨ كتابة رقم تجريبي سريع (40291844)
+                    </button>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="phone-primary-btn"
+                    data-ui-id="btn-confirm-pay"
+                    data-ui-label="تأكيد ودفع الفاتورة"
+                  >
+                    تأكيد ودفع 340 ج.م
+                  </button>
+                </div>
+
+                <!-- Screen: Bank Success -->
+                <div class="app-screen" id="screen-bank-success" data-screen-id="bank-success">
+                  <div class="success-view">
+                    <div class="success-badge">🎉</div>
+                    <h3>تم الدفع بنجاح 🎉</h3>
+                    <p>تم سداد فاتورة الكهرباء بمبلغ <strong>340 ج.م</strong> من حسابك في بنك النيل الرقمي.</p>
+                    <div class="receipt-box">
+                      <div><span>رقم العملية</span><strong dir="ltr">#NB-90421</strong></div>
+                      <div><span>رقم العداد</span><strong id="receiptMeterValue" dir="ltr">40291844</strong></div>
+                      <div><span>الحالة</span><strong class="text-emerald">مدفوعة ✓</strong></div>
+                    </div>
+                    <button
+                      type="button"
+                      class="phone-secondary-btn"
+                      data-ui-id="btn-bank-done"
+                      data-ui-label="العودة للرئيسية"
+                    >
+                      العودة للرئيسية
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mini-App 2: Google Account -->
+              <div class="mini-app" id="app-google" data-app-id="google">
+                <!-- Screen: Google Name -->
+                <div class="app-screen is-active" id="screen-google-name" data-screen-id="google-name">
+                  <div class="google-brand">
+                    <span class="g-word">
+                      <span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span>
+                    </span>
+                    <h3>إنشاء حساب جوجل جديد</h3>
+                    <p>أدخل اسمك الأول واسم العائلة</p>
+                  </div>
+
+                  <div class="form-field-block">
+                    <label for="googleNameInput" class="field-label">الاسم الكامل</label>
+                    <input
+                      type="text"
+                      id="googleNameInput"
+                      class="phone-input"
+                      data-ui-id="input-google-name"
+                      data-ui-label="حقل الاسم"
+                      placeholder="مثال: سعاد إبراهيم"
+                    />
+                    <button type="button" class="helper-autofill-btn" id="autofillGoogleNameBtn">
+                      ✨ كتابة اسم تجريبي (سعاد إبراهيم)
+                    </button>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="phone-primary-btn google-btn"
+                    data-ui-id="btn-google-name-next"
+                    data-ui-label="زر التالي بعد الاسم"
+                  >
+                    التالي
+                  </button>
+                </div>
+
+                <!-- Screen: Google Email -->
+                <div class="app-screen" id="screen-google-email" data-screen-id="google-email">
+                  <div class="google-brand">
+                    <span class="g-word">
+                      <span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span>
+                    </span>
+                    <h3>اختار عنوان الإيميل</h3>
+                    <p>ده الإيميل اللي هيدخلك على خدمات جوجل</p>
+                  </div>
+
+                  <div class="form-field-block">
+                    <label for="googleEmailInput" class="field-label">اسم المستخدم (Gmail)</label>
+                    <input
+                      type="text"
+                      id="googleEmailInput"
+                      class="phone-input"
+                      data-ui-id="input-google-email"
+                      data-ui-label="حقل الإيميل"
+                      placeholder="soaad.ibrahim@gmail.com"
+                      dir="ltr"
+                    />
+                    <button type="button" class="helper-autofill-btn" id="autofillGoogleEmailBtn">
+                      ✨ اختيار إيميل مقترح (soaad.ibrahim@gmail.com)
+                    </button>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="phone-primary-btn google-btn"
+                    data-ui-id="btn-google-email-next"
+                    data-ui-label="زر التالي بعد الإيميل"
+                  >
+                    التالي
+                  </button>
+                </div>
+
+                <!-- Screen: Google Password -->
+                <div class="app-screen" id="screen-google-password" data-screen-id="google-password">
+                  <div class="google-brand">
+                    <span class="g-word">
+                      <span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span>
+                    </span>
+                    <h3>أنشئ كلمة سر قوية</h3>
+                    <p>ورّيني ما بيحفظش كلمة السر بتاعتك نهائياً</p>
+                  </div>
+
+                  <div class="form-field-block">
+                    <label for="googlePasswordInput" class="field-label">كلمة السر</label>
+                    <input
+                      type="password"
+                      id="googlePasswordInput"
+                      class="phone-input"
+                      data-ui-id="input-google-password"
+                      data-ui-label="حقل كلمة السر"
+                      placeholder="••••••••"
+                      dir="ltr"
+                    />
+                    <button type="button" class="helper-autofill-btn" id="autofillGooglePassBtn">
+                      ✨ إنشاء كلمة سر قوية تلقائياً
+                    </button>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="phone-primary-btn google-btn"
+                    data-ui-id="btn-google-create"
+                    data-ui-label="إنشاء الحساب"
+                  >
+                    تأكيد وإنشاء الحساب
+                  </button>
+                </div>
+
+                <!-- Screen: Google Success -->
+                <div class="app-screen" id="screen-google-success" data-screen-id="google-success">
+                  <div class="success-view">
+                    <div class="success-badge">🎉</div>
+                    <h3>تم إنشاء الحساب 🎉</h3>
+                    <p>أهلاً بك يا <strong id="googleWelcomeName">سعاد إبراهيم</strong>! حسابك على جوجل جاهز للاستخدام.</p>
+                    <div class="receipt-box">
+                      <div><span>الإيميل</span><strong id="googleCreatedEmail" dir="ltr">soaad.ibrahim@gmail.com</strong></div>
+                      <div><span>الحالة</span><strong class="text-emerald">مفعّل وآمن ✓</strong></div>
+                    </div>
+                    <button
+                      type="button"
+                      class="phone-secondary-btn"
+                      data-ui-id="btn-google-done"
+                      data-ui-label="إنشاء حساب آخر"
+                    >
+                      إعادة التجربة
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mini-App 3: Scam Message Inspector -->
+              <div class="mini-app" id="app-scam" data-app-id="scam">
+                <div class="app-screen is-active" id="screen-scam-chat" data-screen-id="scam-chat">
+                  <div class="wa-header">
+                    <div class="wa-avatar">؟</div>
+                    <div>
+                      <strong dir="ltr">+20 155 902 4418</strong>
+                      <small>رقم غير مسجل • واتساب</small>
+                    </div>
+                    <span class="wa-shield-tag">فحص تلقائي</span>
+                  </div>
+
+                  <div class="wa-chat-body">
+                    <div class="wa-date-pill">اليوم</div>
+
+                    <div class="wa-bubble-incoming">
+                      <p>
+                        🎉 <strong>مبروك كسبت 50 ألف جنيه</strong> في السحب السنوي! لاستلام الجائزة فوراً أدخل بيانات بطاقتك هنا:
+                      </p>
+                      <button
+                        type="button"
+                        class="wa-suspicious-link"
+                        data-ui-id="scam-suspicious-link"
+                        data-ui-label="رابط استلام الجائزة المشبوه"
+                        dir="ltr"
+                      >
+                        http://nile-prize-50k.xyz/claim-now
+                      </button>
+                      <span class="wa-time">1:02 م</span>
+                    </div>
+
+                    <div class="scam-action-footer">
+                      <button
+                        type="button"
+                        class="scam-safe-btn"
+                        data-ui-id="btn-block-scam"
+                        data-ui-label="حظر الرقم وحذف الرسالة بأمان"
+                      >
+                        🛡️ حظر المرسل وحذف الرسالة
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="app-screen" id="screen-scam-safe" data-screen-id="scam-safe">
+                  <div class="success-view">
+                    <div class="success-badge">🛡️</div>
+                    <h3>تم تأمين موبايلك بنجاح</h3>
+                    <p>تم حظر الرقم الوهمي ومسح رابط الاحتيال قبل ما يسبب أي ضرر لحسابك.</p>
+                    <button
+                      type="button"
+                      class="phone-secondary-btn"
+                      data-ui-id="btn-scam-reset"
+                      data-ui-label="إعادة اختبار رسالة النصب"
+                    >
+                      عرض الرسالة تاني
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- =================================================
+                   REAL DARK SPOTLIGHT HIGHLIGHT & COPILOT OVERLAY
+                   ================================================= -->
+              <div class="spotlight-layer" id="spotlightLayer" hidden>
+                <div class="spotlight-cutout" id="spotlightCutout"></div>
+                <div class="pointing-hand" id="pointingHand" aria-hidden="true">👆</div>
+              </div>
+
+              <!-- Compact Floating Warreeny Bar inside Phone Screen -->
+              <div class="copilot-speech-card" id="copilotSpeechCard" hidden role="status" aria-live="polite">
+                <div class="speech-card-top">
+                  <div class="copilot-identity">
+                    <div class="voice-wave" id="voiceWave" aria-hidden="true">
+                      <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <strong id="copilotTitle">ورّيني</strong>
+                    <span class="recognized-pill" id="recognizedTextPill" hidden></span>
+                  </div>
+                  <div class="speech-card-actions">
+                    <button type="button" class="compact-icon-btn" id="cardReplayBtn" title="اسمع تاني" aria-label="اسمع تاني">🔊</button>
+                    <button type="button" class="compact-icon-btn" id="closeCopilotCardBtn" title="إيقاف" aria-label="إيقاف">✕</button>
+                  </div>
+                </div>
+
+                <p class="speech-text" id="copilotSpokenText"></p>
+                <p class="scam-reason-text" id="copilotScamReason" hidden></p>
+
+                <form class="inline-fallback-form" id="inlineFallbackForm" hidden>
+                  <input
+                    type="text"
+                    id="inlineQueryInput"
+                    class="inline-fallback-input"
+                    placeholder="اكتب طلبك: عايز ادفع الكهرباء..."
+                    autocomplete="off"
+                  />
+                  <button type="submit" class="inline-fallback-btn">تم</button>
+                </form>
+              </div>
+
+              <!-- Sleek Floating Circular Mic Icon Inside Bottom-Left of Phone Screen -->
+              <button
+                type="button"
+                class="warreeny-fab"
+                id="warreenyFab"
+                aria-label="اضغط واتكلم مع ورّيني"
+                title="اضغط واتكلم مع ورّيني"
+              >
+                <span class="fab-ring" aria-hidden="true"></span>
+                <span class="fab-icon" aria-hidden="true">🎙️</span>
+              </button>
+            </div>
+
+            <!-- Phone Home Indicator -->
+            <div class="phone-home-bar" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       MODAL 1: ANDROID DOWNLOAD / EARLY ACCESS
+       ========================================================= -->
+  <div class="modal-backdrop" id="downloadModal" hidden role="dialog" aria-modal="true" aria-labelledby="downloadModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn" data-close-modal="downloadModal" aria-label="إغلاق">✕</button>
+      <span class="modal-badge badge-amber">📲 قريباً على Google Play</span>
+      <h3 id="downloadModalTitle">حمّل تطبيق ورّيني (Android)</h3>
+      <p class="modal-desc">
+        نسخة الـ Android التجريبية (APK) بتشتغل كمساعد فوق كل التطبيقات. سجل رقمك أو إيميلك عشان يوصلك رابط التحميل المباشر فوراً:
+      </p>
+
+      <form id="downloadSignupForm" class="modal-form">
+        <input
+          type="text"
+          id="downloadContactInput"
+          class="modal-input"
+          placeholder="رقم الموبايل (010...) أو البريد الإلكتروني"
+          required
+        />
+        <button type="submit" class="modal-primary-btn">
+          احجز رابط تحميل APK التجريبي
+        </button>
+      </form>
+      <p class="modal-success-msg" id="downloadSuccessMsg" hidden>
+        ✅ تم التسجيل بنجاح! هنبعتلك رابط تحميل نسخة ورّيني التجريبية فور جاهزيتها.
+      </p>
+
+      <div class="modal-divider"><span>أو</span></div>
+      <button type="button" class="modal-secondary-btn" id="modalLaunchDemoBtn">
+        ▶️ جرّب البروتوتايب التفاعلي لايف دلوقتي
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 2: SUBSCRIPTION & EGYPTIAN PAYMENT METHODS
+       ========================================================= -->
+  <div class="modal-backdrop" id="subscribeModal" hidden role="dialog" aria-modal="true" aria-labelledby="subscribeModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn" data-close-modal="subscribeModal" aria-label="إغلاق">✕</button>
+      <span class="modal-badge badge-teal">✨ تجربة مجانية 7 أيام</span>
+      <h3 id="subscribeModalTitle">تفعيل الاشتراك</h3>
+
+      <div class="modal-plan-summary">
+        <div>
+          <strong id="modalPlanName">باقة العيلة</strong>
+          <small id="modalPlanCycle">اشتراك شهري</small>
+        </div>
+        <strong class="modal-plan-price" id="modalPlanPrice">150 ج.م / شهرياً</strong>
+      </div>
+
+      <form id="subscribeForm" class="modal-form">
+        <span class="payment-label">اختار طريقة الدفع المناسبة في مصر:</span>
+        <div class="payment-methods" role="radiogroup" aria-label="طرق الدفع">
+          <button type="button" class="payment-method-btn is-selected" data-pay-method="vodafone">
+            📱 فودافون كاش
+          </button>
+          <button type="button" class="payment-method-btn" data-pay-method="instapay">
+            ⚡ إنستاباي
+          </button>
+          <button type="button" class="payment-method-btn" data-pay-method="card">
+            💳 بطاقة بنكية
+          </button>
+        </div>
+
+        <input
+          type="text"
+          id="paymentAccountInput"
+          class="modal-input"
+          placeholder="رقم محفظة فودافون كاش (010...)"
+          required
+        />
+
+        <button type="submit" class="modal-primary-btn">
+          ابدأ الـ 7 أيام المجانية الآن
+        </button>
+      </form>
+
+      <p class="modal-success-msg" id="subscribeSuccessMsg" hidden>
+        🎉 تم تسجيل طلب اشتراكك بنجاح! بتستمتع دلوقتي بـ 7 أيام مجانية بدون أي خصم.
+      </p>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
